@@ -31,40 +31,13 @@ The platform combines automated AI predictions with manual annotation and correc
 ## Project Structure
 
 ```text
-AI Vision/
-│
+AI-Vision/
 ├── backend/
-│   ├── app/
-│   ├── uploads/
-│   └── main.py
-│
 ├── frontend/
-│   ├── app.py
-│   ├── saved_annotations/
-│   └── experiment_results/
-│
 ├── model-training/
-│   ├── preprocess.py
-│   ├── dataset.py
-│   ├── train.py
-│   └── evaluate.py
-│
-├── dataset/
-│   └── construction-ppe/
-│       ├── images/
-│       │   ├── train/
-│       │   └── val/
-│       ├── labels/
-│       │   ├── train/
-│       │   └── val/
-│       └── data.yaml
-│
-├── models/
-│
 ├── run.py
 ├── requirements.txt
 └── README.md
-
 ```
 
 ## Setup and Installation
