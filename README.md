@@ -126,13 +126,13 @@ The project uses a construction safety dataset containing 1,000 images:
 - 12 object classes
 - YOLO-format annotations
 
-**Dataset download:** [Add dataset link]
+**Dataset download:** https://github.com/ultralytics/assets/releases/download/v0.0.0/construction-ppe.zip?utm_source=chatgpt.com
 
 ## Model
 
 The project uses the pretrained DETR ResNet-50 architecture, fine-tuned for construction safety detection using the construction PPE dataset.
 
-**Trained model checkpoint:** [Add model link]
+**Trained model checkpoint**
 
 The pretrained architecture is based on the `facebook/detr-resnet-50` model.
 
