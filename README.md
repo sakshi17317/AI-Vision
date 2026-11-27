@@ -82,7 +82,7 @@ AI-Vision/
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/sakshi17317/AI-Vision.git
 
 cd AI-Vision
 
