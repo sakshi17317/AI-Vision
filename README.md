@@ -1,8 +1,8 @@
-\# AI Vision – Construction Safety Detection and Annotation Platform
+# AI Vision – Construction Safety Detection and Annotation Platform
 
 
 
-\## Overview
+## Overview
 
 AI Vision is an AI-assisted image annotation platform designed to support construction safety monitoring. It uses computer vision to detect construction workers, personal protective equipment (PPE), and PPE violations.
 
@@ -12,47 +12,47 @@ The platform combines automated AI predictions with manual annotation and correc
 
 
 
-\## Features
+## Features
 
-\- Upload construction site images.
+- Upload construction site images.
 
-\- Generate AI-assisted bounding-box annotations.
+- Generate AI-assisted bounding-box annotations.
 
-\- Detect construction safety equipment and violations.
+- Detect construction safety equipment and violations.
 
-\- Manually draw and review annotations.
+- Manually draw and review annotations.
 
-\- Accept or delete AI-generated annotations.
+- Accept or delete AI-generated annotations.
 
-\- Export annotations in YOLO format.
+- Export annotations in YOLO format.
 
-\- Compare manual and AI-assisted annotation time.
-
-
-
-\## Technology Stack
-
-\- Python
-
-\- PyTorch
-
-\- Hugging Face Transformers
-
-\- DETR (DEtection TRansformer)
-
-\- FastAPI
-
-\- Streamlit
-
-\- OpenCV
-
-\- NumPy
-
-\- Pandas
+- Compare manual and AI-assisted annotation time.
 
 
 
-\## Project Structure
+## Technology Stack
+
+- Python
+
+- PyTorch
+
+- Hugging Face Transformers
+
+- DETR (DEtection TRansformer)
+
+- FastAPI
+
+- Streamlit
+
+- OpenCV
+
+- NumPy
+
+- Pandas
+
+
+
+## Project Structure
 
 ```text
 
@@ -74,11 +74,11 @@ AI-Vision/
 
 
 
-\## Setup
+## Setup
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 ```bash
 
@@ -90,7 +90,7 @@ cd AI-Vision
 
 
 
-\### 2. Create a virtual environment
+### 2. Create a virtual environment
 
 ```bash
 
@@ -100,7 +100,7 @@ python -m venv venv
 
 
 
-\### 3. Activate it
+### 3. Activate it
 
 
 
@@ -114,7 +114,7 @@ venv\\Scripts\\activate
 
 
 
-\### 4. Install dependencies
+### 4. Install dependencies
 
 ```bash
 
@@ -124,7 +124,7 @@ pip install -r requirements.txt
 
 
 
-\### 5. Download required model and dataset files
+### 5. Download required model and dataset files
 
 
 
@@ -138,9 +138,9 @@ Download the required files using the links provided in the Model and Dataset se
 
 Place them in the following locations:
 
-\- Dataset: `dataset/`
+- Dataset: `dataset/`
 
-\- Trained model: `models/`
+- Trained model: `models/`
 
 
 
@@ -148,7 +148,7 @@ The model directory structure must match the paths configured in the backend.
 
 
 
-\## Run the Application
+## Run the Application
 
 
 
@@ -164,19 +164,19 @@ python run.py
 
 
 
-\## Model Training and Evaluation
+## Model Training and Evaluation
 
 
 
 The `model-training/` directory contains the scripts for:
 
-\- Dataset preprocessing
+- Dataset preprocessing
 
-\- Dataset loading
+- Dataset loading
 
-\- Model training and fine-tuning
+- Model training and fine-tuning
 
-\- Model evaluation
+- Model evaluation
 
 
 
@@ -200,19 +200,19 @@ Check the individual scripts for any additional dataset or checkpoint arguments.
 
 
 
-\## Dataset
+## Dataset
 
 
 
 The project uses a construction safety dataset containing 1,000 images:
 
-\- 800 training images
+- 800 training images
 
-\- 200 validation images
+- 200 validation images
 
-\- 12 object classes
+- 12 object classes
 
-\- YOLO-format annotations
+- YOLO-format annotations
 
 
 
@@ -220,7 +220,7 @@ Dataset download: \*\*\[Add dataset link]\*\*
 
 
 
-\## Model
+## Model
 
 
 
@@ -232,19 +232,19 @@ Model checkpoint download: \*\*\[Add model link]\*\*
 
 
 
-\## Evaluation
+## Evaluation
 
 
 
 The evaluation scripts calculate object detection metrics including:
 
-\- mAP@0.5
+- mAP@0.5
 
-\- mAP@0.5:0.95
+- mAP@0.5:0.95
 
-\- Precision
+- Precision
 
-\- Recall
+- Recall
 
 
 
@@ -252,19 +252,15 @@ Evaluation results and experimental comparisons are documented in the project re
 
 
 
-\## References
+## References
 
-\- DETR: https://github.com/facebookresearch/detr
+- DETR: https://github.com/facebookresearch/detr
 
-\- Hugging Face Transformers: https://huggingface.co/docs/transformers
+- Hugging Face Transformers: https://huggingface.co/docs/transformers
 
-\- PyTorch: https://pytorch.org/
+- PyTorch: https://pytorch.org/
 
-\- FastAPI: https://fastapi.tiangolo.com/
+- FastAPI: https://fastapi.tiangolo.com/
 
-\- Streamlit: https://streamlit.io/
-
-
-
-
+- Streamlit: https://streamlit.io/
 
