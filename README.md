@@ -1,266 +1,159 @@
 # AI Vision – Construction Safety Detection and Annotation Platform
 
-
-
 ## Overview
 
 AI Vision is an AI-assisted image annotation platform designed to support construction safety monitoring. It uses computer vision to detect construction workers, personal protective equipment (PPE), and PPE violations.
 
-
-
 The platform combines automated AI predictions with manual annotation and correction tools, helping users create labelled datasets more efficiently.
-
-
 
 ## Features
 
 - Upload construction site images.
-
 - Generate AI-assisted bounding-box annotations.
-
-- Detect construction safety equipment and violations.
-
+- Detect construction safety equipment and PPE violations.
 - Manually draw and review annotations.
-
 - Accept or delete AI-generated annotations.
-
 - Export annotations in YOLO format.
-
 - Compare manual and AI-assisted annotation time.
-
-
 
 ## Technology Stack
 
 - Python
-
 - PyTorch
-
 - Hugging Face Transformers
-
 - DETR (DEtection TRansformer)
-
 - FastAPI
-
 - Streamlit
-
 - OpenCV
-
 - NumPy
-
 - Pandas
-
-
 
 ## Project Structure
 
 ```text
-
 AI-Vision/
-
 ├── backend/
-
 ├── frontend/
-
 ├── model-training/
-
 ├── run.py
-
 ├── requirements.txt
-
 └── README.md
-
 ```
 
-
-
-## Setup
-
-
+## Setup and Installation
 
 ### 1. Clone the repository
 
 ```bash
-
 git clone https://github.com/sakshi17317/AI-Vision.git
-
 cd AI-Vision
-
 ```
-
-
 
 ### 2. Create a virtual environment
 
 ```bash
-
 python -m venv venv
-
 ```
 
+### 3. Activate the virtual environment
 
+**Windows (CMD):**
 
-### 3. Activate it
+```cmd
+venv\Scripts\activate
+```
 
-
-
-Windows:
+**Linux/macOS:**
 
 ```bash
-
-venv\\Scripts\\activate
-
+source venv/bin/activate
 ```
-
-
 
 ### 4. Install dependencies
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
+### 5. Download the required model and dataset
 
+The trained model checkpoints and construction safety dataset are hosted separately because of their large file sizes.
 
-### 5. Download required model and dataset files
+Download the required files from the links in the Model and Dataset sections below.
 
-
-
-The trained model checkpoints and construction safety dataset are hosted separately because of their large size.
-
-
-
-Download the required files using the links provided in the Model and Dataset section below.
-
-
-
-Place them in the following locations:
+Place the downloaded files in the following locations:
 
 - Dataset: `dataset/`
-
 - Trained model: `models/`
 
+Ensure that the directory structure matches the paths expected by the application and training scripts.
 
+## Running the Application
 
-The model directory structure must match the paths configured in the backend.
-
-
-
-## Run the Application
-
-
-
-After installation and model setup, launch the application with:
-
-
+After completing the setup and placing the required model files, launch the application from the project root:
 
 ```bash
-
 python run.py
-
 ```
 
-
+The launcher starts the application services. Open the local URL displayed in the terminal to access the platform.
 
 ## Model Training and Evaluation
 
-
-
-The `model-training/` directory contains the scripts for:
+The `model-training/` directory contains scripts for:
 
 - Dataset preprocessing
-
 - Dataset loading
-
 - Model training and fine-tuning
-
 - Model evaluation
 
-
-
-Run the scripts from the project root using:
-
-
+Run the scripts from the project root:
 
 ```bash
-
 python model-training/preprocess.py
-
 python model-training/train.py
-
 python model-training/evaluate.py
-
 ```
 
-
-
-Check the individual scripts for any additional dataset or checkpoint arguments.
-
-
+Ensure that the dataset and required model configuration are available before running these scripts. Refer to the individual scripts for any additional arguments or configuration requirements.
 
 ## Dataset
-
-
 
 The project uses a construction safety dataset containing 1,000 images:
 
 - 800 training images
-
 - 200 validation images
-
 - 12 object classes
-
 - YOLO-format annotations
 
-
-
-Dataset download: \*\*\[Add dataset link]\*\*
-
-
+**Dataset download:** [Add dataset link]
 
 ## Model
 
+The project uses the pretrained DETR ResNet-50 architecture, fine-tuned for construction safety detection using the construction PPE dataset.
 
+**Trained model checkpoint:** [Add model link]
 
-The project uses the pretrained DETR ResNet-50 architecture, fine-tuned for construction safety detection.
-
-
-
-Model checkpoint download: \*\*\[Add model link]\*\*
-
-
+The pretrained architecture is based on the `facebook/detr-resnet-50` model.
 
 ## Evaluation
 
+The project includes evaluation scripts for measuring object detection performance.
 
+The evaluation metrics include:
 
-The evaluation scripts calculate object detection metrics including:
+- **mAP@0.5:** Mean Average Precision at an IoU threshold of 0.5.
+- **mAP@0.5:0.95:** Mean Average Precision averaged across IoU thresholds from 0.5 to 0.95.
+- **Precision:** Proportion of predicted detections that are correct.
+- **Recall:** Proportion of ground-truth objects successfully detected.
 
-- mAP@0.5
-
-- mAP@0.5:0.95
-
-- Precision
-
-- Recall
-
-
-
-Evaluation results and experimental comparisons are documented in the project report.
-
-
+The evaluation scripts are available in the `model-training/` directory. Experimental results and manual-versus-AI annotation comparisons are documented in the project report.
 
 ## References
 
 - DETR: https://github.com/facebookresearch/detr
-
 - Hugging Face Transformers: https://huggingface.co/docs/transformers
-
 - PyTorch: https://pytorch.org/
-
 - FastAPI: https://fastapi.tiangolo.com/
-
 - Streamlit: https://streamlit.io/
 
