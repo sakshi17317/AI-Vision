@@ -1,0 +1,84 @@
+
+============================================================
+TRAIN DATASET
+============================================================
+Images: 800
+Label files: 800
+Missing label files: 0
+Orphan label files: 0
+Corrupted images: 0
+Total annotation rows: 11902
+Valid annotations: 11902
+Invalid annotations: 0
+
+CLASS DISTRIBUTION
+0: helmet: 1282
+1: gloves: 1548
+2: vest: 1476
+3: boots: 2003
+4: goggles: 612
+5: Person: 1962
+6: no_helmet: 634
+7: no_goggle: 265
+8: no_gloves: 839
+9: no_boots: 569
+10: forklift: 275
+11: no_vest: 437
+
+IMAGE DIMENSIONS
+(2048, 1360): 294 images
+(2048, 1152): 113 images
+(1360, 2048): 113 images
+(1152, 2048): 113 images
+(2048, 2048): 112 images
+(1536, 1024): 34 images
+(2048, 1536): 16 images
+(1448, 1086): 4 images
+(1264, 848): 1 images
+
+============================================================
+VAL DATASET
+============================================================
+Images: 200
+Label files: 200
+Missing label files: 0
+Orphan label files: 0
+Corrupted images: 0
+Total annotation rows: 2961
+Valid annotations: 2961
+Invalid annotations: 0
+
+CLASS DISTRIBUTION
+0: helmet: 294
+1: gloves: 381
+2: vest: 340
+3: boots: 481
+4: goggles: 139
+5: Person: 481
+6: no_helmet: 179
+7: no_goggle: 82
+8: no_gloves: 203
+9: no_boots: 178
+10: forklift: 73
+11: no_vest: 130
+
+IMAGE DIMENSIONS
+(2048, 1360): 67 images
+(2048, 2048): 29 images
+(2048, 1152): 28 images
+(1360, 2048): 28 images
+(1152, 2048): 28 images
+(2048, 1536): 10 images
+(1536, 1024): 8 images
+(1448, 1086): 1 images
+(1264, 848): 1 images
+
+============================================================
+OVERALL DATASET SUMMARY
+============================================================
+Total images: 1000
+Total valid annotations: 14863
+Invalid annotations: 0
+Corrupted images: 0
+Missing label files: 0
+Orphan label files: 0
